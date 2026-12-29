@@ -19,7 +19,7 @@ def _print_help() -> int:
     print(
         "decepticon-cli — headless / CI entry\n\n"
         "Subcommands:\n"
-        "  scan               Run a one-shot security scan and emit SARIF\n"
+        "  scan               Run a one-shot headless security scan\n"
         "  schedule           Schedule engagement runs on a cron (create|list|delete)\n"
         "  auth               Show provider/auth configuration (API keys + subscriptions)\n\n"
         "  blue-engagement    Create/read the Blue target configuration (blue.json)\n\n"
