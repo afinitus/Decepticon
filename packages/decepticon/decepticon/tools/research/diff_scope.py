@@ -50,9 +50,9 @@ def get_diff_scope(diff_base: str = "main", diff_head: str = "HEAD") -> str:
 
     changes: list[dict] = []
     for line in result.stdout.strip().splitlines():
-        parts = line.split("\t", 1)
-        if len(parts) == 2:
-            status, filepath = parts
+        parts = line.split("\t")
+        if len(parts) >= 2:
+            status, filepath = parts[0], parts[-1]
             ext = Path(filepath).suffix
             changes.append(
                 {
