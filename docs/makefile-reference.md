@@ -58,7 +58,7 @@ make dogfood    # full OSS UX
 
 | Target | Description |
 |--------|-------------|
-| `make test [ARGS=...]` | Run Python tests (`pytest`) inside the Docker container |
+| `make test [ARGS=...]` | Run Python tests (`pytest`) on the host via `uv` |
 | `make test-local [ARGS=...]` | Run Python tests locally (requires `uv sync --dev`) |
 
 CLI tests are part of `make quality-cli`. To run them in isolation: `npm run test --workspace=@decepticon/tui`.
