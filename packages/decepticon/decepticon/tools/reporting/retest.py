@@ -100,7 +100,7 @@ def record_finding_retest(
         verdict = verdict.strip().lower()
         if verdict not in _VERDICTS:
             raise ValueError(
-                f"invalid verdict: {verdict:?} (valid: {', '.join(sorted(_VERDICTS))})"
+                f"invalid verdict: {verdict!r} (valid: {', '.join(sorted(_VERDICTS))})"
             )
         summary = summary.strip()
         evidence = evidence.strip()
