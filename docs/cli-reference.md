@@ -13,7 +13,7 @@
 | `decepticon attach <name> [--continue]` | Open a saved workspace in the interactive terminal |
 | `decepticon logs --engagement <name-or-thread-id> --limit 20` | Replay recent conversation messages |
 | `decepticon cancel <name-or-thread-id>` | Request cancellation of the active run; services stay up |
-| `decepticon skill install [--client codex\|claude\|both]` | Install the external coding-agent wrapper skill |
+| `decepticon skill install [--client codex\|claude\|opencode\|both]` | Install the external coding-agent wrapper skill |
 | `decepticon doctor [--json]` | Read-only installation and connection diagnostics |
 | `decepticon logs [service]` | Follow service logs (default: `langgraph`) |
 | `decepticon kg-health` | Diagnose the Neo4j knowledge graph |
