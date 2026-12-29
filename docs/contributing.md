@@ -52,7 +52,7 @@ packages/decepticon/decepticon/skills/  # Reusable capability knowledge
 
 clients/
 ├── launcher/        # Installed Go launcher
-├── cli/             # TypeScript/Ink terminal UI
+├── tui/             # TypeScript/Ink terminal UI
 ├── desktop/         # Tauri work shell; not in the OSS installer
 └── shared/          # Shared streaming utilities (@decepticon/streaming)
 
